@@ -1,0 +1,161 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+}
+
+/* HEADER */
+h1{
+    font-family: Arial;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    text-indent: 0; /* FIXED (was breaking mobile) */
+    word-spacing: 5px;
+    text-transform: uppercase;
+}
+
+/* PARAGRAPH */
+p{
+    font-family: Arial;
+    font-size: 15px;
+    word-spacing: 5px;
+    line-height: 25px;
+}
+
+/* TABLE (design preserved) */
+table{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+/* Borders restored properly */
+table, th, td {
+    border: 1px solid black;
+}
+
+caption{
+    font-family: Arial;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+th{
+    font-size: 20px;
+    color: rgb(234, 154, 6);
+    font-style: italic;
+    background-color: #f5f5f5;
+}
+
+td{
+    color: rgb(172, 44, 9);
+    text-align: left;
+    padding: 8px;
+}
+
+/* H2 */
+h2{
+    color: orange;
+    text-align: center;
+    font-family: Arial;
+    font-size: 25px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+/* SECTION */
+.section{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap; /* FIXED for mobile */
+}
+
+/* MAKE IMAGES RESPONSIVE */
+img{
+    max-width: 100%;
+    height: auto;
+}
+
+/* INFO SECTION */
+.info{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap; /* FIXED */
+}
+
+/* FIX iframe */
+.info iframe{
+    width: 100%;  /* FIXED from 1000px */
+    height: 300px;
+}
+
+/* HAPPY SECTION */
+.happy {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap; /* FIXED */
+}
+
+.happy img{
+    border-radius: 10px;
+}
+
+/* FORM */
+.happy form{
+    background-color: rgba(113, 90, 5, 0.306);
+    width: 350px;
+    margin: 30px auto;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    text-align: left;
+}
+
+/* FIXED SELECTOR (VERY IMPORTANT) */
+.happy input,
+.happy select,
+.happy textarea{
+    width: 80%;
+    margin-top: 3px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* BUTTON */
+button {
+    background-color: #716d0c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: #3d710c;
+}
+
+/* PARAGRAPH BOX */
+#paral{
+    background-color: rgba(239, 238, 235, 0.979);
+    text-align: center;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    margin: 30px auto;
+    padding: 15px;
+    width: 350px;
+    border-radius: 5px;
+}
+
+/* MOBILE TABLE SCROLL (keeps design) */
+@media (max-width: 768px){
+    table{
+        display: block;
+        overflow-x: auto;
+    }
+}
